@@ -7,9 +7,9 @@
   },
   "keywords": [],
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start -p 4000",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start -p 4000",
     "lint": "next lint",
     "prod": "next build && next export -o _static"
   },
